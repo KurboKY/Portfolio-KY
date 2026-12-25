@@ -1,5 +1,7 @@
 # Popular Roblox Games Dataset
 
 ## Problem/Question
-Do dislikes/likes correlate in anyway with visits in a Roblox games?
+Do dislikes scale linearly with visits, or do mega-hits get disproportionately more/fewer dislikes?
+## Data
+
 
